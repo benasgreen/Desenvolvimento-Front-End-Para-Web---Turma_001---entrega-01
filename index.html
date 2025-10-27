@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ONG Exemplo — Página Inicial</title>
+<meta name="description" content="ONG Exemplo: missão, projetos e como ajudar.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header role="banner">
+<nav aria-label="Menu principal">
+<a class="logo" href="index.html">ONG Exemplo</a>
+<button id="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu" hidden>
+<li><a href="index.html">Início</a></li>
+<li><a href="projetos.html">Projetos</a></li>
+<li><a href="cadastro.html">Cadastre-se</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+</nav>
+</header>
+
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+<h1 id="hero-title">Nossa missão: transformar realidades</h1>
+<p>Trabalhamos com educação, saúde e inclusão digital.</p>
+<picture>
+<source srcset="assets/img/hero.webp" type="image/webp">
+<img src="assets/img/hero.jpg" alt="Voluntários em atividade" loading="lazy">
+</picture>
+</section>
+
+
+<section aria-labelledby="sobre-title">
+<h2 id="sobre-title">Sobre a ONG</h2>
+<p>Nossa ONG atua desde 2010 promovendo projetos sociais com foco em tecnologia e inclusão.</p>
+<a href="projetos.html">Conheça nossos projetos</a>
+</section>
+
+
+<section aria-labelledby="impacto-title">
+<h2 id="impacto-title">Números e impacto</h2>
+<ul>
+<li><strong>3.000</strong> voluntários cadastrados</li>
+<li><strong>120</strong> projetos realizados</li>
+<li><strong>R$ 1.500.000</strong> captados</li>
+</ul>
+</section>
+
+
+<section id="contato" aria-labelledby="contato-title">
+<h2 id="contato-title">Contato</h2>
+<address>
+<p>Rua Exemplo, 123 — Cidade, Estado</p>
+<p>Email: <a href="mailto:contato@ongexemplo.org">contato@ongexemplo.org</a></p>
+<p>Telefone: <a href="tel:+5511999999999">(11) 99999-9999</a></p>
+</address>
+</section>
+</main>
+
+
+<footer role="contentinfo">
+<p>© <span id="ano"></span> ONG Exemplo — Transparência e impacto social</p>
+</footer>
+
+
+<script src="js/scripts.js" defer></script>
+</body>
+</html>
